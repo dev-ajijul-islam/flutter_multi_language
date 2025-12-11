@@ -39,7 +39,7 @@ class MyHomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Multi Language"),
+        title: Text("appbar_title").tr(),
         backgroundColor: Colors.red,
         foregroundColor: Colors.white,
       ),
